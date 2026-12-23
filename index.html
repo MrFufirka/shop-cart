@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Магазин комп’ютерних аксесуарів</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Магазин комп’ютерних аксесуарів</h1>
+  </header>
+
+  <main>
+    <section class="products">
+      <!-- товар 1 -->
+      <div class="card" data-id="1">
+        <img class="product-img" src="img/keyboard.svg" alt="Клавіатура">
+        <h3 class="item-title">Клавіатура</h3>
+        <p class="item-info">Механічна, з підсвіткою</p>
+        <div class="price"><span class="price_currency">1450</span> грн</div>
+        <div class="card-actions">
+          <div class="counter">
+            <button type="button" data-action="minus" aria-label="Зменшити кількість">−</button>
+            <span data-counter>1</span>
+            <button type="button" data-action="plus" aria-label="Збільшити кількість">+</button>
+          </div>
+          <button type="button" class="btn" data-cart>У кошик</button>
+        </div>
+      </div>
+
+      <!-- товар 2 -->
+      <div class="card" data-id="2">
+        <img class="product-img" src="img/mouse.svg" alt="Комп’ютерна миша">
+        <h3 class="item-title">Комп’ютерна миша</h3>
+        <p class="item-info">Бездротова, 6 кнопок</p>
+        <div class="price"><span class="price_currency">620</span> грн</div>
+        <div class="card-actions">
+          <div class="counter">
+            <button type="button" data-action="minus" aria-label="Зменшити кількість">−</button>
+            <span data-counter>1</span>
+            <button type="button" data-action="plus" aria-label="Збільшити кількість">+</button>
+          </div>
+          <button type="button" class="btn" data-cart>У кошик</button>
+        </div>
+      </div>
+
+      <!-- товар 3 -->
+      <div class="card" data-id="3">
+        <img class="product-img" src="img/headphones.svg" alt="Навушники">
+        <h3 class="item-title">Навушники</h3>
+        <p class="item-info">З мікрофоном</p>
+        <div class="price"><span class="price_currency">980</span> грн</div>
+        <div class="card-actions">
+          <div class="counter">
+            <button type="button" data-action="minus" aria-label="Зменшити кількість">−</button>
+            <span data-counter>1</span>
+            <button type="button" data-action="plus" aria-label="Збільшити кількість">+</button>
+          </div>
+          <button type="button" class="btn" data-cart>У кошик</button>
+        </div>
+      </div>
+
+      <!-- товар 4 -->
+      <div class="card" data-id="4">
+        <img class="product-img" src="img/monitor.svg" alt="Монітор">
+        <h3 class="item-title">Монітор</h3>
+        <p class="item-info">24 дюйми, Full HD</p>
+        <div class="price"><span class="price_currency">5200</span> грн</div>
+        <div class="card-actions">
+          <div class="counter">
+            <button type="button" data-action="minus" aria-label="Зменшити кількість">−</button>
+            <span data-counter>1</span>
+            <button type="button" data-action="plus" aria-label="Збільшити кількість">+</button>
+          </div>
+          <button type="button" class="btn" data-cart>У кошик</button>
+        </div>
+      </div>
+
+      <!-- товар 5 -->
+      <div class="card" data-id="5">
+        <img class="product-img" src="img/speaker.svg" alt="Колонка">
+        <h3 class="item-title">Колонка</h3>
+        <p class="item-info">Портативна, Bluetooth</p>
+        <div class="price"><span class="price_currency">890</span> грн</div>
+        <div class="card-actions">
+          <div class="counter">
+            <button type="button" data-action="minus" aria-label="Зменшити кількість">−</button>
+            <span data-counter>1</span>
+            <button type="button" data-action="plus" aria-label="Збільшити кількість">+</button>
+          </div>
+          <button type="button" class="btn" data-cart>У кошик</button>
+        </div>
+      </div>
+
+      <!-- товар 6 -->
+      <div class="card" data-id="6">
+        <img class="product-img" src="img/usb.svg" alt="USB-накопичувач">
+        <h3 class="item-title">USB-накопичувач</h3>
+        <p class="item-info">64 ГБ, USB 3.0</p>
+        <div class="price"><span class="price_currency">240</span> грн</div>
+        <div class="card-actions">
+          <div class="counter">
+            <button type="button" data-action="minus" aria-label="Зменшити кількість">−</button>
+            <span data-counter>1</span>
+            <button type="button" data-action="plus" aria-label="Збільшити кількість">+</button>
+          </div>
+          <button type="button" class="btn" data-cart>У кошик</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="cart">
+      <h2>Ваше замовлення</h2>
+
+      <!-- повідомлення, яке видно, коли кошик порожній -->
+      <p class="cart-empty" data-cart-empty>Кошик порожній</p>
+
+      <!-- сюди JavaScript додає товари -->
+      <div class="cart-wrapper"></div>
+
+      <!-- сума та оформлення, приховані при порожньому кошику -->
+      <div class="none" data-cart-order>
+        <p class="cart-total">До сплати: <span class="total-price">0</span> грн</p>
+        <form id="order-form">
+          <h3>Оформити замовлення</h3>
+          <input type="tel" name="phone" placeholder="Номер телефону" aria-label="Номер телефону" required>
+          <button type="submit" class="btn">Замовити</button>
+        </form>
+        <p class="note">Це навчальний сайт, дані нікуди не надсилаються.</p>
+      </div>
+
+      <p class="order-message none" data-order-message></p>
+    </aside>
+  </main>
+
+  <footer>Навчальний проєкт · Пілецький</footer>
+
+  <script src="js/toggleCartStatus.js"></script>
+  <script src="js/calcCartPrice1.js"></script>
+  <script src="js/card.js"></script>
+</body>
+</html>
