@@ -40,6 +40,7 @@ function addToCart(card) {
     id: card.dataset.id,
     imgSrc: card.querySelector('.product-img').getAttribute('src'),
     title: card.querySelector('.item-title').innerText,
+    info: card.querySelector('.item-info').innerText,
     price: card.querySelector('.price_currency').innerText,
     counter: cardCounter.innerText
   };
@@ -58,6 +59,7 @@ function addToCart(card) {
         <img src="${productInfo.imgSrc}" alt="${productInfo.title}">
         <div>
           <h4>${productInfo.title}</h4>
+          <p class="item-info">${productInfo.info}</p>
           <div class="counter">
             <button type="button" data-action="minus" aria-label="Зменшити кількість">−</button>
             <span data-counter>${productInfo.counter}</span>
